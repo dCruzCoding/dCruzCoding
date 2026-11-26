@@ -196,7 +196,7 @@ Projects developed as part of Microsoft Azure Cloud training.
 - **Email:** For projects → [dcruzcoding@gmail.com](mailto:dcruzcoding@gmail.com) / [dacruzjurado@gmail.com](mailto:dacruzjurado@gmail.com) ← For professional opportunities
 - **LinkedIn:** [Daniel Cruz Jurado](https://www.linkedin.com/in/daniel-cruzjurado)
 
----
+
 
 Thanks for visiting my profile! Feel free to connect if you'd like to chat or discuss a potential collaboration.
 
@@ -208,7 +208,7 @@ Thanks for visiting my profile! Feel free to connect if you'd like to chat or di
 
 ---
 
-# 🇪🇸 Español
+# //////////////////////////////////////////////////////////////////////////////////////////////
 
 ## 👋 Buenas! Bienvenido a mi repositorio, soy Daniel Cruz - *dCruzCoding*
 
@@ -383,7 +383,7 @@ Proyectos para la formación en Microsoft Azure Cloud.
 - **Correo**: Para proyectos -> [dcruzcoding@gmail.com](mailto:dcruzcoding@gmail.com) / [dacruzjurado@gmail.com](mailto:dacruzjurado@gmail.com) <- Para trabajo
 - **LinkedIn**: [Daniel Cruz Jurado](https://www.linkedin.com/in/daniel-cruzjurado)
 
----
+
 
 ¡Gracias por visitar mi perfil! No dudes en conectarme si deseas charlar o proponer algo.
 
