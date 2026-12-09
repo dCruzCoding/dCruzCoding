@@ -2,7 +2,7 @@
 
 ## 👋 Hi! Welcome to my GitHub profile. I'm Daniel Cruz — *dCruzCoding*
 
-I'm passionate about the **human mind** and **solution development** — two fields where understanding **information processing** is essential. My **hybrid background** allows me to combine complementary disciplines, bringing **creativity** and **dedication** to projects in the **technology** and **neuroscience** fields.
+I'm passionate about the **human mind** and **solution development** — two fields where understanding **information processing** is essential. My **hybrid background** allows me to combine complementary disciplines, bringing **creativity** and **dedication** to projects in the **technology** and **behaviour science** fields.
 
 [📄 CV Spanish Version](./CV_DanielCruzJurado.pdf) [OUTDATED]
 [📄 CV English Version](./CV_DanielCJ_englishversion.pdf) [OUTDATED]
@@ -212,7 +212,7 @@ Thanks for visiting my profile! Feel free to connect if you'd like to chat or di
 
 ## 👋 Buenas! Bienvenido a mi repositorio, soy Daniel Cruz - *dCruzCoding*
 
-Soy un apasionado de la **mente humana** y del **desarrollo de soluciones**, dos áreas donde entender el **procesamiento de la información** es esencial. Mi **perfil híbrido** me permite combinar disciplinas, que se retroalimentan entre sí, impulsando con **creatividad** y **dedicación** proyectos del sector **tecnológico** y/o **neurocientífico**.
+Soy un apasionado de la **mente humana** y del **desarrollo de soluciones**, dos áreas donde entender el **procesamiento de la información** es esencial. Mi **perfil híbrido** me permite combinar disciplinas, que se retroalimentan entre sí, impulsando con **creatividad** y **dedicación** proyectos del sector **tecnológico** y/o **de ciencias del comportamiento**.
 
 [📄 Curriculum Vitae](./CV_DanielCruzJurado.pdf)  [DESACTUALIZADO]
 [📄 CV English Version](./CV_DanielCJ_englishversion.pdf)   [DESACTUALIZADO]
